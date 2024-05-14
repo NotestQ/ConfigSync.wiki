@@ -7,6 +7,13 @@ Example:
 internal static Configuration MyConfig = new Configuration("ConfigName", "UniqueConfigGUID", InitialValue);  
 ```  
 
+## Name
+Not used anywhere internally.  
+
+## GUID
+This is the key that the library will use to identify your config following BepInEx logic, your name can be anything but your GUID should be unique among configs that you create and other mod's configs.  
+Ex: "PlayerHealth" is my mod's config name and "Notest.PlayerHealth" is my GUID.  
+
 ## InitialValue
 This is the value that the player has set the configuration to, not the value represented by the lobby.  
 
